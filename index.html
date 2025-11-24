@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Flipbook</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #fafafa;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .wrapper {
+            width: 90%;
+            max-width: 900px;
+            text-align: center;
+        }
+
+        .flipbook {
+            width: 100%;
+            height: 500px;
+            border: 1px solid lightgray;
+            border-radius: 8px;
+        }
+
+        @media (max-width: 600px) {
+            .flipbook {
+                height: 400px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="wrapper">
+        <iframe 
+            allowfullscreen=""
+            allow="clipboard-write"
+            scrolling="no"
+            class="flipbook"
+            src="https://heyzine.com/flip-book/192509ba91.html">
+        </iframe>
+    </div>
+
+</body>
+</html>
